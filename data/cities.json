@@ -1,0 +1,3505 @@
+{
+  "columns": ["Name", "Country", "Capital", "Continent", "Population"],
+  "rows": [
+    {
+      "Name": "Tokyo",
+      "Country": "Japan",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "37785000"
+    },
+    {
+      "Name": "Jakarta",
+      "Country": "Indonesia",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "33756000"
+    },
+    {
+      "Name": "Delhi",
+      "Country": "India",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "32226000"
+    },
+    {
+      "Name": "Guangzhou",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "26940000"
+    },
+    {
+      "Name": "Mumbai",
+      "Country": "India",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "24973000"
+    },
+    {
+      "Name": "Manila",
+      "Country": "Philippines",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "24922000"
+    },
+    {
+      "Name": "Shanghai",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "24073000"
+    },
+    {
+      "Name": "Sao Paulo",
+      "Country": "Brazil",
+      "Capital": "admin",
+      "Continent": "South America",
+      "Population": "23086000"
+    },
+    {
+      "Name": "Seoul",
+      "Country": "South Korea",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "23016000"
+    },
+    {
+      "Name": "Mexico City",
+      "Country": "Mexico",
+      "Capital": "primary",
+      "Continent": "North America",
+      "Population": "21804000"
+    },
+    {
+      "Name": "Kolkata",
+      "Country": "India",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "21747000"
+    },
+    {
+      "Name": "Cairo",
+      "Country": "Egypt",
+      "Capital": "primary",
+      "Continent": "Africa",
+      "Population": "20296000"
+    },
+    {
+      "Name": "Karachi",
+      "Country": "Pakistan",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "20249000"
+    },
+    {
+      "Name": "Dhaka",
+      "Country": "Bangladesh",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "19134000"
+    },
+    {
+      "Name": "New York",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "18832416"
+    },
+    {
+      "Name": "Beijing",
+      "Country": "China",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "18522000"
+    },
+    {
+      "Name": "Bangkok",
+      "Country": "Thailand",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "18007000"
+    },
+    {
+      "Name": "Shenzhen",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "17619000"
+    },
+    {
+      "Name": "Moscow",
+      "Country": "Russia",
+      "Capital": "primary",
+      "Continent": "Europe",
+      "Population": "17332000"
+    },
+    {
+      "Name": "Buenos Aires",
+      "Country": "Argentina",
+      "Capital": "primary",
+      "Continent": "South America",
+      "Population": "16710000"
+    },
+    {
+      "Name": "Lagos",
+      "Country": "Nigeria",
+      "Capital": "minor",
+      "Continent": "Africa",
+      "Population": "16637000"
+    },
+    {
+      "Name": "Bangalore",
+      "Country": "India",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "15386000"
+    },
+    {
+      "Name": "Ho Chi Minh City",
+      "Country": "Vietnam",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "15136000"
+    },
+    {
+      "Name": "Osaka",
+      "Country": "Japan",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "15126000"
+    },
+    {
+      "Name": "Chengdu",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "14645000"
+    },
+    {
+      "Name": "Istanbul",
+      "Country": "Turkey",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "14441000"
+    },
+    {
+      "Name": "Tehran",
+      "Country": "Iran",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "14148000"
+    },
+    {
+      "Name": "Kinshasa",
+      "Country": "Congo (Kinshasa)",
+      "Capital": "primary",
+      "Continent": "Africa",
+      "Population": "12836000"
+    },
+    {
+      "Name": "Rio de Janeiro",
+      "Country": "Brazil",
+      "Capital": "admin",
+      "Continent": "South America",
+      "Population": "12592000"
+    },
+    {
+      "Name": "Chennai",
+      "Country": "India",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "12395000"
+    },
+    {
+      "Name": "Xian",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "12328000"
+    },
+    {
+      "Name": "Lahore",
+      "Country": "Pakistan",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "12306000"
+    },
+    {
+      "Name": "Chongqing",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "12135000"
+    },
+    {
+      "Name": "Los Angeles",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "11885717"
+    },
+    {
+      "Name": "London",
+      "Country": "United Kingdom",
+      "Capital": "primary",
+      "Continent": "Europe",
+      "Population": "11262000"
+    },
+    {
+      "Name": "Paris",
+      "Country": "France",
+      "Capital": "primary",
+      "Continent": "Europe",
+      "Population": "11060000"
+    },
+    {
+      "Name": "Linyi",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "10820000"
+    },
+    {
+      "Name": "Dongguan",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "10646000"
+    },
+    {
+      "Name": "Baoding",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "10546831"
+    },
+    {
+      "Name": "Hyderabad",
+      "Country": "India",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "10494000"
+    },
+    {
+      "Name": "Tianjin",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "10368000"
+    },
+    {
+      "Name": "Lima",
+      "Country": "Peru",
+      "Capital": "primary",
+      "Continent": "South America",
+      "Population": "10320000"
+    },
+    {
+      "Name": "Wuhan",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "10251000"
+    },
+    {
+      "Name": "Nanyang",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "9577771"
+    },
+    {
+      "Name": "Hangzhou",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "9523000"
+    },
+    {
+      "Name": "Nagoya",
+      "Country": "Japan",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "9197000"
+    },
+    {
+      "Name": "Luanda",
+      "Country": "Angola",
+      "Capital": "primary",
+      "Continent": "Africa",
+      "Population": "9051000"
+    },
+    {
+      "Name": "Foshan",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "9042500"
+    },
+    {
+      "Name": "Kuala Lumpur",
+      "Country": "Malaysia",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "8911000"
+    },
+    {
+      "Name": "Zhoukou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "8677800"
+    },
+    {
+      "Name": "Tongshan",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "8669000"
+    },
+    {
+      "Name": "Hanoi",
+      "Country": "Vietnam",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "8587100"
+    },
+    {
+      "Name": "Chicago",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "8489066"
+    },
+    {
+      "Name": "Nanjing",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "8422000"
+    },
+    {
+      "Name": "Heze",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "8287693"
+    },
+    {
+      "Name": "Pune",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "8231000"
+    },
+    {
+      "Name": "Jining",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "8081905"
+    },
+    {
+      "Name": "Bogota",
+      "Country": "Colombia",
+      "Capital": "primary",
+      "Continent": "South America",
+      "Population": "8034649"
+    },
+    {
+      "Name": "Ahmedabad",
+      "Country": "India",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "8009000"
+    },
+    {
+      "Name": "Shenyang",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "7964000"
+    },
+    {
+      "Name": "Dar es Salaam",
+      "Country": "Tanzania",
+      "Capital": "admin",
+      "Continent": "",
+      "Population": "7962000"
+    },
+    {
+      "Name": "Khartoum",
+      "Country": "Sudan",
+      "Capital": "primary",
+      "Continent": "Africa",
+      "Population": "7869000"
+    },
+    {
+      "Name": "Johannesburg",
+      "Country": "South Africa",
+      "Capital": "admin",
+      "Continent": "Africa",
+      "Population": "7860781"
+    },
+    {
+      "Name": "Fuyang",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "7599913"
+    },
+    {
+      "Name": "Hong Kong",
+      "Country": "Hong Kong",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "7450000"
+    },
+    {
+      "Name": "Ganzhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "7396873"
+    },
+    {
+      "Name": "Shangqiu",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "7325300"
+    },
+    {
+      "Name": "Cangzhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "7300783"
+    },
+    {
+      "Name": "Riyadh",
+      "Country": "Saudi Arabia",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "7237000"
+    },
+    {
+      "Name": "Santiago",
+      "Country": "Chile",
+      "Capital": "primary",
+      "Continent": "South America",
+      "Population": "7171000"
+    },
+    {
+      "Name": "Zhumadian",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "7008427"
+    },
+    {
+      "Name": "Zhanjiang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "6981236"
+    },
+    {
+      "Name": "Rangoon",
+      "Country": "Burma",
+      "Capital": "primary",
+      "Continent": "",
+      "Population": "6874000"
+    },
+    {
+      "Name": "Yancheng",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "6709629"
+    },
+    {
+      "Name": "Bijie",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "6686100"
+    },
+    {
+      "Name": "Xingtai",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "6645766"
+    },
+    {
+      "Name": "Hengyang",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "6645243"
+    },
+    {
+      "Name": "Shaoyang",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "6563520"
+    },
+    {
+      "Name": "Surabaya",
+      "Country": "Indonesia",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "6556000"
+    },
+    {
+      "Name": "Surat",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "6538000"
+    },
+    {
+      "Name": "Quanzhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "6480000"
+    },
+    {
+      "Name": "Shangrao",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "6435300"
+    },
+    {
+      "Name": "Zunyi",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "6270700"
+    },
+    {
+      "Name": "Madrid",
+      "Country": "Spain",
+      "Capital": "primary",
+      "Continent": "Europe",
+      "Population": "6211000"
+    },
+    {
+      "Name": "Baghdad",
+      "Country": "Iraq",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "6183000"
+    },
+    {
+      "Name": "Maoming",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "6174050"
+    },
+    {
+      "Name": "Miami",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "6113982"
+    },
+    {
+      "Name": "Xinyang",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "6109106"
+    },
+    {
+      "Name": "Houston",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "6046392"
+    },
+    {
+      "Name": "Singapore",
+      "Country": "Singapore",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "5983000"
+    },
+    {
+      "Name": "Prayagraj",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "5954391"
+    },
+    {
+      "Name": "Huanggang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "5882719"
+    },
+    {
+      "Name": "Dalian",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "5871474"
+    },
+    {
+      "Name": "Ankara",
+      "Country": "Turkey",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "5864049"
+    },
+    {
+      "Name": "Dallas",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "5843632"
+    },
+    {
+      "Name": "Qingdao",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "5818255"
+    },
+    {
+      "Name": "Yulin",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "5796766"
+    },
+    {
+      "Name": "Liaocheng",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "5789863"
+    },
+    {
+      "Name": "Douala",
+      "Country": "Cameroon",
+      "Capital": "admin",
+      "Continent": "Africa",
+      "Population": "5768400"
+    },
+    {
+      "Name": "Qujing",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "5765775"
+    },
+    {
+      "Name": "Nangandao",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "5708191"
+    },
+    {
+      "Name": "Addis Ababa",
+      "Country": "Ethiopia",
+      "Capital": "primary",
+      "Continent": "Africa",
+      "Population": "5704000"
+    },
+    {
+      "Name": "Philadelphia",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "5696588"
+    },
+    {
+      "Name": "Toronto",
+      "Country": "Canada",
+      "Capital": "admin",
+      "Continent": "North America",
+      "Population": "5647656"
+    },
+    {
+      "Name": "Zhengzhou",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "5621593"
+    },
+    {
+      "Name": "Nanchong",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "5607565"
+    },
+    {
+      "Name": "Jinan",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "5606374"
+    },
+    {
+      "Name": "Giza",
+      "Country": "Egypt",
+      "Capital": "admin",
+      "Continent": "Africa",
+      "Population": "5598402"
+    },
+    {
+      "Name": "Saint Petersburg",
+      "Country": "Russia",
+      "Capital": "admin",
+      "Continent": "Europe",
+      "Population": "5597763"
+    },
+    {
+      "Name": "Jieyang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "5577814"
+    },
+    {
+      "Name": "Dezhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "5568235"
+    },
+    {
+      "Name": "Nairobi",
+      "Country": "Kenya",
+      "Capital": "primary",
+      "Continent": "Africa",
+      "Population": "5545000"
+    },
+    {
+      "Name": "Guadalajara",
+      "Country": "Mexico",
+      "Capital": "admin",
+      "Continent": "North America",
+      "Population": "5525000"
+    },
+    {
+      "Name": "Taian",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "5472217"
+    },
+    {
+      "Name": "Dazhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "5385422"
+    },
+    {
+      "Name": "Belo Horizonte",
+      "Country": "Brazil",
+      "Capital": "admin",
+      "Continent": "South America",
+      "Population": "5328000"
+    },
+    {
+      "Name": "Suzhou",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "5324476"
+    },
+    {
+      "Name": "Monterrey",
+      "Country": "Mexico",
+      "Capital": "admin",
+      "Continent": "North America",
+      "Population": "5324281"
+    },
+    {
+      "Name": "Yongzhou",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "5289824"
+    },
+    {
+      "Name": "Changde",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "5279102"
+    },
+    {
+      "Name": "Xiangyang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "5260951"
+    },
+    {
+      "Name": "Atlanta",
+      "Country": "United States",
+      "Capital": "admin",
+      "Continent": "North America",
+      "Population": "5211164"
+    },
+    {
+      "Name": "Pudong",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "5187200"
+    },
+    {
+      "Name": "Washington",
+      "Country": "United States",
+      "Capital": "primary",
+      "Continent": "North America",
+      "Population": "5146120"
+    },
+    {
+      "Name": "Zhaotong",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "5092611"
+    },
+    {
+      "Name": "Zhangzhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "5054328"
+    },
+    {
+      "Name": "Yueyang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "5051922"
+    },
+    {
+      "Name": "Melbourne",
+      "Country": "Australia",
+      "Capital": "admin",
+      "Continent": "Oceania",
+      "Population": "5031195"
+    },
+    {
+      "Name": "Yichun",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "5007702"
+    },
+    {
+      "Name": "Abidjan",
+      "Country": "Côte d’Ivoire",
+      "Capital": "primary",
+      "Continent": "",
+      "Population": "4980000"
+    },
+    {
+      "Name": "Guilin",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4931137"
+    },
+    {
+      "Name": "Pingdingshan",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "4904701"
+    },
+    {
+      "Name": "Alexandria",
+      "Country": "Egypt",
+      "Capital": "admin",
+      "Continent": "Africa",
+      "Population": "4870000"
+    },
+    {
+      "Name": "Bozhou",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "4850657"
+    },
+    {
+      "Name": "Sydney",
+      "Country": "Australia",
+      "Capital": "admin",
+      "Continent": "Oceania",
+      "Population": "4840600"
+    },
+    {
+      "Name": "Barcelona",
+      "Country": "Spain",
+      "Capital": "admin",
+      "Continent": "Europe",
+      "Population": "4800000"
+    },
+    {
+      "Name": "Yuncheng",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "4774508"
+    },
+    {
+      "Name": "Cape Town",
+      "Country": "South Africa",
+      "Capital": "primary",
+      "Continent": "Africa",
+      "Population": "4770313"
+    },
+    {
+      "Name": "Changsha",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "4766296"
+    },
+    {
+      "Name": "Suqian",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "4719178"
+    },
+    {
+      "Name": "Jeddah",
+      "Country": "Saudi Arabia",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "4697000"
+    },
+    {
+      "Name": "Weinan",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4688744"
+    },
+    {
+      "Name": "Berlin",
+      "Country": "Germany",
+      "Capital": "primary",
+      "Continent": "Europe",
+      "Population": "4679500"
+    },
+    {
+      "Name": "Chenzhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4667134"
+    },
+    {
+      "Name": "Jiangmen",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4630300"
+    },
+    {
+      "Name": "Mianyang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4613862"
+    },
+    {
+      "Name": "Jiujiang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4600276"
+    },
+    {
+      "Name": "Huaihua",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "4587594"
+    },
+    {
+      "Name": "Huanglongsi",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "4564900"
+    },
+    {
+      "Name": "Taizhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4512762"
+    },
+    {
+      "Name": "Belahi",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "4487379"
+    },
+    {
+      "Name": "Yibin",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4471896"
+    },
+    {
+      "Name": "Jian",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4469176"
+    },
+    {
+      "Name": "Yangzhou",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "4459760"
+    },
+    {
+      "Name": "Kunming",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "4422686"
+    },
+    {
+      "Name": "Changchun",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "4408154"
+    },
+    {
+      "Name": "Luan",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4393699"
+    },
+    {
+      "Name": "Xinpu",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4393482"
+    },
+    {
+      "Name": "Langfang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4358839"
+    },
+    {
+      "Name": "Boston",
+      "Country": "United States",
+      "Capital": "admin",
+      "Continent": "North America",
+      "Population": "4355184"
+    },
+    {
+      "Name": "Urumqi",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "4335017"
+    },
+    {
+      "Name": "Suzhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4330000"
+    },
+    {
+      "Name": "Guigang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4316262"
+    },
+    {
+      "Name": "Shantou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4312192"
+    },
+    {
+      "Name": "Jiangguanchi",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4307488"
+    },
+    {
+      "Name": "Kabul",
+      "Country": "Afghanistan",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "4273156"
+    },
+    {
+      "Name": "Xiaoganzhan",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "4270371"
+    },
+    {
+      "Name": "Bamako",
+      "Country": "Mali",
+      "Capital": "primary",
+      "Continent": "Africa",
+      "Population": "4227569"
+    },
+    {
+      "Name": "Kano",
+      "Country": "Nigeria",
+      "Capital": "admin",
+      "Continent": "Africa",
+      "Population": "4224966"
+    },
+    {
+      "Name": "Luzhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4218427"
+    },
+    {
+      "Name": "Hefei",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "4216940"
+    },
+    {
+      "Name": "Hengshui",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4212933"
+    },
+    {
+      "Name": "Fortaleza",
+      "Country": "Brazil",
+      "Capital": "admin",
+      "Continent": "South America",
+      "Population": "4167996"
+    },
+    {
+      "Name": "Anqing",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4165284"
+    },
+    {
+      "Name": "Zhangjiakou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4118908"
+    },
+    {
+      "Name": "Zhaoqing",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4113594"
+    },
+    {
+      "Name": "Shijiazhuang",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "4098243"
+    },
+    {
+      "Name": "Ningbo",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4087523"
+    },
+    {
+      "Name": "Qiqihar",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4067489"
+    },
+    {
+      "Name": "Phoenix",
+      "Country": "United States",
+      "Capital": "admin",
+      "Continent": "North America",
+      "Population": "4065338"
+    },
+    {
+      "Name": "Liuzhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4041700"
+    },
+    {
+      "Name": "Chifeng",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4035967"
+    },
+    {
+      "Name": "Xiaoxita",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "4017607"
+    },
+    {
+      "Name": "Amman",
+      "Country": "Jordan",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "4007526"
+    },
+    {
+      "Name": "Linfen",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "3976481"
+    },
+    {
+      "Name": "Xianyang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3959842"
+    },
+    {
+      "Name": "Chuzhou",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "3937868"
+    },
+    {
+      "Name": "Kumasi",
+      "Country": "Ghana",
+      "Capital": "admin",
+      "Continent": "Africa",
+      "Population": "3903480"
+    },
+    {
+      "Name": "Zhuzhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3902738"
+    },
+    {
+      "Name": "Taiyuan",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "3875053"
+    },
+    {
+      "Name": "Qingyuan",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3874000"
+    },
+    {
+      "Name": "Meizhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3873239"
+    },
+    {
+      "Name": "Yiyang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3851564"
+    },
+    {
+      "Name": "Nanning",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "3837978"
+    },
+    {
+      "Name": "Harbin",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "3830000"
+    },
+    {
+      "Name": "Loudi",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "3826996"
+    },
+    {
+      "Name": "Abuja",
+      "Country": "Nigeria",
+      "Capital": "primary",
+      "Continent": "Africa",
+      "Population": "3770000"
+    },
+    {
+      "Name": "Yokohama",
+      "Country": "Japan",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "3757630"
+    },
+    {
+      "Name": "Suihua",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3756167"
+    },
+    {
+      "Name": "Binzhou",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "3748474"
+    },
+    {
+      "Name": "Zaozhuang",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "3729140"
+    },
+    {
+      "Name": "Detroit",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "3716929"
+    },
+    {
+      "Name": "Xiamen",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3707090"
+    },
+    {
+      "Name": "Mashhad",
+      "Country": "Iran",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "3700000"
+    },
+    {
+      "Name": "Montreal",
+      "Country": "Canada",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "3675219"
+    },
+    {
+      "Name": "Fuzhou",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "3671192"
+    },
+    {
+      "Name": "Wuhu",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3644420"
+    },
+    {
+      "Name": "Medan",
+      "Country": "Indonesia",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "3632000"
+    },
+    {
+      "Name": "Yulinshi",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "3624750"
+    },
+    {
+      "Name": "Fuzhou",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "3614866"
+    },
+    {
+      "Name": "Wenzhou",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "3604446"
+    },
+    {
+      "Name": "Changzhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3601079"
+    },
+    {
+      "Name": "Puyang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3598740"
+    },
+    {
+      "Name": "Nanchang",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "3576547"
+    },
+    {
+      "Name": "Baicheng",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3571505"
+    },
+    {
+      "Name": "Seattle",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "3555253"
+    },
+    {
+      "Name": "Ibadan",
+      "Country": "Nigeria",
+      "Capital": "admin",
+      "Continent": "Africa",
+      "Population": "3552000"
+    },
+    {
+      "Name": "Jiaozuo",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "3521078"
+    },
+    {
+      "Name": "Nadampalaiyam",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "3458045"
+    },
+    {
+      "Name": "Deyang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3456161"
+    },
+    {
+      "Name": "Busan",
+      "Country": "South Korea",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "3453198"
+    },
+    {
+      "Name": "Hechi",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3417945"
+    },
+    {
+      "Name": "Tangshan",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3399231"
+    },
+    {
+      "Name": "Lucknow",
+      "Country": "India",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "3382000"
+    },
+    {
+      "Name": "San Francisco",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "3364862"
+    },
+    {
+      "Name": "Boankra",
+      "Country": "Ghana",
+      "Capital": "",
+      "Continent": "Africa",
+      "Population": "3348000"
+    },
+    {
+      "Name": "Dubai",
+      "Country": "United Arab Emirates",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "3331420"
+    },
+    {
+      "Name": "Anshan",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "3325372"
+    },
+    {
+      "Name": "Guozhen",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3321853"
+    },
+    {
+      "Name": "Baojishi",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "3321853"
+    },
+    {
+      "Name": "Qinzhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3302238"
+    },
+    {
+      "Name": "Guiyang",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "3299724"
+    },
+    {
+      "Name": "Wuxi",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3245179"
+    },
+    {
+      "Name": "Kannankulam",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "3243170"
+    },
+    {
+      "Name": "Caracas",
+      "Country": "Venezuela",
+      "Capital": "primary",
+      "Continent": "South America",
+      "Population": "3242000"
+    },
+    {
+      "Name": "Kotla Qasim Khan",
+      "Country": "Pakistan",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "3219375"
+    },
+    {
+      "Name": "Casablanca",
+      "Country": "Morocco",
+      "Capital": "admin",
+      "Continent": "Africa",
+      "Population": "3215935"
+    },
+    {
+      "Name": "Hanzhong",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "3211462"
+    },
+    {
+      "Name": "Shiyan",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3209004"
+    },
+    {
+      "Name": "Guangan",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3205476"
+    },
+    {
+      "Name": "Faisalabad",
+      "Country": "Pakistan",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3203846"
+    },
+    {
+      "Name": "Changzhi",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3180884"
+    },
+    {
+      "Name": "Tongren",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "3168800"
+    },
+    {
+      "Name": "Bengbu",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "3164467"
+    },
+    {
+      "Name": "Leshan",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "3160168"
+    },
+    {
+      "Name": "Santa Cruz de la Sierra",
+      "Country": "Bolivia",
+      "Capital": "",
+      "Continent": "",
+      "Population": "3151676"
+    },
+    {
+      "Name": "Neijiang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3140678"
+    },
+    {
+      "Name": "Zhenjiang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3113384"
+    },
+    {
+      "Name": "Qinhuangdao",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "3107400"
+    },
+    {
+      "Name": "Bursa",
+      "Country": "Turkey",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "3101833"
+    },
+    {
+      "Name": "Tashkent",
+      "Country": "Uzbekistan",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "3095498"
+    },
+    {
+      "Name": "Guayaquil",
+      "Country": "Ecuador",
+      "Capital": "admin",
+      "Continent": "South America",
+      "Population": "3094420"
+    },
+    {
+      "Name": "Jaipur",
+      "Country": "India",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "3073350"
+    },
+    {
+      "Name": "Lanzhou",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "3067141"
+    },
+    {
+      "Name": "Ouagadougou",
+      "Country": "Burkina Faso",
+      "Capital": "primary",
+      "Continent": "Africa",
+      "Population": "3063271"
+    },
+    {
+      "Name": "Athens",
+      "Country": "Greece",
+      "Capital": "primary",
+      "Continent": "",
+      "Population": "3059764"
+    },
+    {
+      "Name": "San Diego",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "3057778"
+    },
+    {
+      "Name": "Guatemala City",
+      "Country": "Guatemala",
+      "Capital": "primary",
+      "Continent": "North America",
+      "Population": "3014000"
+    },
+    {
+      "Name": "Kuwait City",
+      "Country": "Kuwait",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "2989000"
+    },
+    {
+      "Name": "Qincheng",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2984659"
+    },
+    {
+      "Name": "Izmir",
+      "Country": "Turkey",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "2965900"
+    },
+    {
+      "Name": "Quezon City",
+      "Country": "Philippines",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "2960048"
+    },
+    {
+      "Name": "Kyiv",
+      "Country": "Ukraine",
+      "Capital": "primary",
+      "Continent": "Europe",
+      "Population": "2952301"
+    },
+    {
+      "Name": "Kottarassheri",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2952254"
+    },
+    {
+      "Name": "Meishan",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2950545"
+    },
+    {
+      "Name": "Incheon",
+      "Country": "South Korea",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "2936117"
+    },
+    {
+      "Name": "Ningde",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2910000"
+    },
+    {
+      "Name": "Zhongshan",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2909633"
+    },
+    {
+      "Name": "Minneapolis",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "2906807"
+    },
+    {
+      "Name": "Tampa",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "2906035"
+    },
+    {
+      "Name": "Putian",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2900000"
+    },
+    {
+      "Name": "Mbuji-Mayi",
+      "Country": "Congo (Kinshasa)",
+      "Capital": "admin",
+      "Continent": "Africa",
+      "Population": "2892000"
+    },
+    {
+      "Name": "Tongliao",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2873168"
+    },
+    {
+      "Name": "Chaoyang",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2872857"
+    },
+    {
+      "Name": "Hohhot",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "2866615"
+    },
+    {
+      "Name": "Pyongyang",
+      "Country": "North Korea",
+      "Capital": "primary",
+      "Continent": "",
+      "Population": "2863000"
+    },
+    {
+      "Name": "Shaoguan",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2855131"
+    },
+    {
+      "Name": "Taichung",
+      "Country": "Taiwan",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "2850285"
+    },
+    {
+      "Name": "Cali",
+      "Country": "Colombia",
+      "Capital": "admin",
+      "Continent": "South America",
+      "Population": "2838333"
+    },
+    {
+      "Name": "Heyuan",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2837686"
+    },
+    {
+      "Name": "Wuzhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2820977"
+    },
+    {
+      "Name": "Pretoria",
+      "Country": "South Africa",
+      "Capital": "primary",
+      "Continent": "Africa",
+      "Population": "2818100"
+    },
+    {
+      "Name": "Suining",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2814196"
+    },
+    {
+      "Name": "Omdurman",
+      "Country": "Sudan",
+      "Capital": "",
+      "Continent": "Africa",
+      "Population": "2805396"
+    },
+    {
+      "Name": "Weihai",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2804771"
+    },
+    {
+      "Name": "Rizhao",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2801013"
+    },
+    {
+      "Name": "Malang",
+      "Country": "Indonesia",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2795209"
+    },
+    {
+      "Name": "Stuttgart",
+      "Country": "Germany",
+      "Capital": "admin",
+      "Continent": "Europe",
+      "Population": "2787724"
+    },
+    {
+      "Name": "Daqing",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2781562"
+    },
+    {
+      "Name": "Rome",
+      "Country": "Italy",
+      "Capital": "primary",
+      "Continent": "Europe",
+      "Population": "2748109"
+    },
+    {
+      "Name": "Kaohsiung",
+      "Country": "Taiwan",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "2737660"
+    },
+    {
+      "Name": "Brooklyn",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "2736074"
+    },
+    {
+      "Name": "Xiangtan",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2726181"
+    },
+    {
+      "Name": "Bazhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2712894"
+    },
+    {
+      "Name": "Handan",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2708015"
+    },
+    {
+      "Name": "Brisbane",
+      "Country": "Australia",
+      "Capital": "admin",
+      "Continent": "Oceania",
+      "Population": "2706966"
+    },
+    {
+      "Name": "Jinzhou",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2703853"
+    },
+    {
+      "Name": "Denver",
+      "Country": "United States",
+      "Capital": "admin",
+      "Continent": "North America",
+      "Population": "2691349"
+    },
+    {
+      "Name": "Xinzhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2689668"
+    },
+    {
+      "Name": "Nanping",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2680645"
+    },
+    {
+      "Name": "Gazipura",
+      "Country": "Bangladesh",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2674697"
+    },
+    {
+      "Name": "Shanwei",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2672819"
+    },
+    {
+      "Name": "Maracaibo",
+      "Country": "Venezuela",
+      "Capital": "admin",
+      "Continent": "South America",
+      "Population": "2658355"
+    },
+    {
+      "Name": "Chaozhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2656600"
+    },
+    {
+      "Name": "Baotou",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2650364"
+    },
+    {
+      "Name": "Longyan",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2640000"
+    },
+    {
+      "Name": "Weifang",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2636154"
+    },
+    {
+      "Name": "Huaian",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2632788"
+    },
+    {
+      "Name": "Zibo",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2631647"
+    },
+    {
+      "Name": "Attadappa",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2615266"
+    },
+    {
+      "Name": "Munich",
+      "Country": "Germany",
+      "Capital": "admin",
+      "Continent": "Europe",
+      "Population": "2606021"
+    },
+    {
+      "Name": "Gulou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2606000"
+    },
+    {
+      "Name": "Birmingham",
+      "Country": "United Kingdom",
+      "Capital": "",
+      "Continent": "Europe",
+      "Population": "2590363"
+    },
+    {
+      "Name": "Valencia",
+      "Country": "Venezuela",
+      "Capital": "admin",
+      "Continent": "South America",
+      "Population": "2585202"
+    },
+    {
+      "Name": "Damascus",
+      "Country": "Syria",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "2584771"
+    },
+    {
+      "Name": "Chattogram",
+      "Country": "Bangladesh",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "2581643"
+    },
+    {
+      "Name": "Brazzaville",
+      "Country": "Congo (Brazzaville)",
+      "Capital": "primary",
+      "Continent": "Africa",
+      "Population": "2557100"
+    },
+    {
+      "Name": "Yangjiang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2555600"
+    },
+    {
+      "Name": "Sanaa",
+      "Country": "Yemen",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "2545000"
+    },
+    {
+      "Name": "Barmhan Kalan",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2537000"
+    },
+    {
+      "Name": "Medellin",
+      "Country": "Colombia",
+      "Capital": "admin",
+      "Continent": "South America",
+      "Population": "2529403"
+    },
+    {
+      "Name": "Dingxi",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2524097"
+    },
+    {
+      "Name": "Shaoxing",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2521964"
+    },
+    {
+      "Name": "Yantai",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2511053"
+    },
+    {
+      "Name": "Huizhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2509243"
+    },
+    {
+      "Name": "Xuanzhou",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2500063"
+    },
+    {
+      "Name": "Mirzapur",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2496970"
+    },
+    {
+      "Name": "Hamburg",
+      "Country": "Germany",
+      "Capital": "admin",
+      "Continent": "Europe",
+      "Population": "2496600"
+    },
+    {
+      "Name": "Taipei",
+      "Country": "Taiwan",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "2494813"
+    },
+    {
+      "Name": "Ankang",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2493436"
+    },
+    {
+      "Name": "Zigong",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2489256"
+    },
+    {
+      "Name": "Sanming",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2486450"
+    },
+    {
+      "Name": "Toluca",
+      "Country": "Mexico",
+      "Capital": "admin",
+      "Continent": "North America",
+      "Population": "2476689"
+    },
+    {
+      "Name": "Huangshi",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2469079"
+    },
+    {
+      "Name": "Yaounde",
+      "Country": "Cameroon",
+      "Capital": "primary",
+      "Continent": "Africa",
+      "Population": "2440462"
+    },
+    {
+      "Name": "Zhuhai",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2439585"
+    },
+    {
+      "Name": "Huludao",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2434194"
+    },
+    {
+      "Name": "Baoshan",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2431211"
+    },
+    {
+      "Name": "Mecca",
+      "Country": "Saudi Arabia",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "2427924"
+    },
+    {
+      "Name": "Vancouver",
+      "Country": "Canada",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "2426160"
+    },
+    {
+      "Name": "Lianshan",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2426000"
+    },
+    {
+      "Name": "Beirut",
+      "Country": "Lebanon",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "2421354"
+    },
+    {
+      "Name": "Salvador",
+      "Country": "Brazil",
+      "Capital": "admin",
+      "Continent": "South America",
+      "Population": "2417678"
+    },
+    {
+      "Name": "Bucharest",
+      "Country": "Romania",
+      "Capital": "primary",
+      "Continent": "Europe",
+      "Population": "2412530"
+    },
+    {
+      "Name": "Longba",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2407272"
+    },
+    {
+      "Name": "Nagpur",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2405665"
+    },
+    {
+      "Name": "Queens",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "2405464"
+    },
+    {
+      "Name": "Tieling",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2388294"
+    },
+    {
+      "Name": "Yunfu",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2383350"
+    },
+    {
+      "Name": "Bekasi",
+      "Country": "Indonesia",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2381053"
+    },
+    {
+      "Name": "Daegu",
+      "Country": "South Korea",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "2376044"
+    },
+    {
+      "Name": "Ghaziabad",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2375820"
+    },
+    {
+      "Name": "Luoyang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2372571"
+    },
+    {
+      "Name": "Luohe",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2367490"
+    },
+    {
+      "Name": "Algiers",
+      "Country": "Algeria",
+      "Capital": "primary",
+      "Continent": "Africa",
+      "Population": "2364230"
+    },
+    {
+      "Name": "Anshun",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2353100"
+    },
+    {
+      "Name": "Huainan",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2333896"
+    },
+    {
+      "Name": "Depok",
+      "Country": "Indonesia",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2330333"
+    },
+    {
+      "Name": "Konya",
+      "Country": "Turkey",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "2320241"
+    },
+    {
+      "Name": "Haiphong",
+      "Country": "Vietnam",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "2310280"
+    },
+    {
+      "Name": "Yanjiang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2308631"
+    },
+    {
+      "Name": "Guangyuan",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2305657"
+    },
+    {
+      "Name": "Baku",
+      "Country": "Azerbaijan",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "2300500"
+    },
+    {
+      "Name": "Yingkou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2296540"
+    },
+    {
+      "Name": "Mudanjiang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2290208"
+    },
+    {
+      "Name": "Riverside",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "2288508"
+    },
+    {
+      "Name": "Fukuoka",
+      "Country": "Japan",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "2286000"
+    },
+    {
+      "Name": "Nantong",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2261382"
+    },
+    {
+      "Name": "Lincang",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2257991"
+    },
+    {
+      "Name": "Las Vegas",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "2256509"
+    },
+    {
+      "Name": "Haikou",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "2250000"
+    },
+    {
+      "Name": "Yuxi",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2249502"
+    },
+    {
+      "Name": "Tangerang",
+      "Country": "Indonesia",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2237006"
+    },
+    {
+      "Name": "Supaul",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2229076"
+    },
+    {
+      "Name": "Almaty",
+      "Country": "Kazakhstan",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "2228675"
+    },
+    {
+      "Name": "Vienna",
+      "Country": "Austria",
+      "Capital": "primary",
+      "Continent": "Europe",
+      "Population": "2223236"
+    },
+    {
+      "Name": "Esfahan",
+      "Country": "Iran",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "2219343"
+    },
+    {
+      "Name": "Xining",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "2208708"
+    },
+    {
+      "Name": "Jincheng",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2194545"
+    },
+    {
+      "Name": "Baltimore",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "2189589"
+    },
+    {
+      "Name": "Dandong",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2188436"
+    },
+    {
+      "Name": "Yanan",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2187009"
+    },
+    {
+      "Name": "Qinbaling",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2179716"
+    },
+    {
+      "Name": "Gaoping",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2174000"
+    },
+    {
+      "Name": "Awka",
+      "Country": "Nigeria",
+      "Capital": "admin",
+      "Continent": "Africa",
+      "Population": "2171900"
+    },
+    {
+      "Name": "Taizhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2162461"
+    },
+    {
+      "Name": "Maanshan",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2159930"
+    },
+    {
+      "Name": "Jiamusi",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2156505"
+    },
+    {
+      "Name": "Perth",
+      "Country": "Australia",
+      "Capital": "admin",
+      "Continent": "Oceania",
+      "Population": "2141834"
+    },
+    {
+      "Name": "Gaziantep",
+      "Country": "Turkey",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "2130432"
+    },
+    {
+      "Name": "Phnom Penh",
+      "Country": "Cambodia",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "2129371"
+    },
+    {
+      "Name": "St. Louis",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "2127843"
+    },
+    {
+      "Name": "Mogadishu",
+      "Country": "Somalia",
+      "Capital": "primary",
+      "Continent": "Africa",
+      "Population": "2120000"
+    },
+    {
+      "Name": "Lishui",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2116957"
+    },
+    {
+      "Name": "Kowloon",
+      "Country": "Hong Kong",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2108419"
+    },
+    {
+      "Name": "Cordoba",
+      "Country": "Argentina",
+      "Capital": "admin",
+      "Continent": "South America",
+      "Population": "2106734"
+    },
+    {
+      "Name": "Zamboanga City",
+      "Country": "Philippines",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "2100000"
+    },
+    {
+      "Name": "Rawalpindi",
+      "Country": "Pakistan",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2098231"
+    },
+    {
+      "Name": "Havana",
+      "Country": "Cuba",
+      "Capital": "primary",
+      "Continent": "North America",
+      "Population": "2089532"
+    },
+    {
+      "Name": "Chongzuo",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2088692"
+    },
+    {
+      "Name": "Portland",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "2084045"
+    },
+    {
+      "Name": "Laibin",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2074611"
+    },
+    {
+      "Name": "San Antonio",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "2069843"
+    },
+    {
+      "Name": "Vadodara",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2065771"
+    },
+    {
+      "Name": "Qingyang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2061600"
+    },
+    {
+      "Name": "Rajkot",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2043000"
+    },
+    {
+      "Name": "Shangzhou",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2041231"
+    },
+    {
+      "Name": "Vishakhapatnam",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "2035922"
+    },
+    {
+      "Name": "Shengli",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2035338"
+    },
+    {
+      "Name": "Sanmenxia",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2034872"
+    },
+    {
+      "Name": "Warsaw",
+      "Country": "Poland",
+      "Capital": "primary",
+      "Continent": "Europe",
+      "Population": "2028000"
+    },
+    {
+      "Name": "Gujranwala",
+      "Country": "Pakistan",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2027001"
+    },
+    {
+      "Name": "Hezhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "2007858"
+    },
+    {
+      "Name": "Aleppo",
+      "Country": "Syria",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "2003671"
+    },
+    {
+      "Name": "Tijuana",
+      "Country": "Mexico",
+      "Capital": "minor",
+      "Continent": "North America",
+      "Population": "2002000"
+    },
+    {
+      "Name": "Puning",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "1998619"
+    },
+    {
+      "Name": "Indore",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "1994397"
+    },
+    {
+      "Name": "Minsk",
+      "Country": "Belarus",
+      "Capital": "primary",
+      "Continent": "Europe",
+      "Population": "1992862"
+    },
+    {
+      "Name": "Karaj",
+      "Country": "Iran",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "1973470"
+    },
+    {
+      "Name": "Kananga",
+      "Country": "Congo (Kinshasa)",
+      "Capital": "admin",
+      "Continent": "Africa",
+      "Population": "1971704"
+    },
+    {
+      "Name": "Huaibei",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "1970265"
+    },
+    {
+      "Name": "Peshawar",
+      "Country": "Pakistan",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "1970042"
+    },
+    {
+      "Name": "Sacramento",
+      "Country": "United States",
+      "Capital": "admin",
+      "Continent": "North America",
+      "Population": "1962998"
+    },
+    {
+      "Name": "Sapporo",
+      "Country": "Japan",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "1959313"
+    },
+    {
+      "Name": "Tilburg",
+      "Country": "Netherlands",
+      "Capital": "minor",
+      "Continent": "Europe",
+      "Population": "1944588"
+    },
+    {
+      "Name": "Austin",
+      "Country": "United States",
+      "Capital": "admin",
+      "Continent": "North America",
+      "Population": "1915031"
+    },
+    {
+      "Name": "Orlando",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "1913597"
+    },
+    {
+      "Name": "Davao",
+      "Country": "Philippines",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "1910167"
+    },
+    {
+      "Name": "Songjiang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "1909713"
+    },
+    {
+      "Name": "Yinchuan",
+      "Country": "China",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "1901793"
+    },
+    {
+      "Name": "Abhepur",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "1895686"
+    },
+    {
+      "Name": "Thane",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "1886941"
+    },
+    {
+      "Name": "Multan",
+      "Country": "Pakistan",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "1871843"
+    },
+    {
+      "Name": "Port Harcourt",
+      "Country": "Nigeria",
+      "Capital": "admin",
+      "Continent": "Africa",
+      "Population": "1865000"
+    },
+    {
+      "Name": "Fushun",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "1861372"
+    },
+    {
+      "Name": "Tainan",
+      "Country": "Taiwan",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "1856642"
+    },
+    {
+      "Name": "Pingliang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "1848607"
+    },
+    {
+      "Name": "Siping",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "1814733"
+    },
+    {
+      "Name": "San Juan",
+      "Country": "Puerto Rico",
+      "Capital": "primary",
+      "Continent": "North America",
+      "Population": "1809800"
+    },
+    {
+      "Name": "Pingxiang",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "1804805"
+    },
+    {
+      "Name": "Bhopal",
+      "Country": "India",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "1798218"
+    },
+    {
+      "Name": "Mosul",
+      "Country": "Iraq",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "1792000"
+    },
+    {
+      "Name": "Diyarbakir",
+      "Country": "Turkey",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "1791373"
+    },
+    {
+      "Name": "Lubumbashi",
+      "Country": "Congo (Kinshasa)",
+      "Capital": "admin",
+      "Continent": "Africa",
+      "Population": "1786397"
+    },
+    {
+      "Name": "Benin City",
+      "Country": "Nigeria",
+      "Capital": "admin",
+      "Continent": "Africa",
+      "Population": "1780000"
+    },
+    {
+      "Name": "Curitiba",
+      "Country": "Brazil",
+      "Capital": "admin",
+      "Continent": "South America",
+      "Population": "1773718"
+    },
+    {
+      "Name": "San Jose",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "1771563"
+    },
+    {
+      "Name": "Shuyangzha",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "1770000"
+    },
+    {
+      "Name": "Adana",
+      "Country": "Turkey",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "1765981"
+    },
+    {
+      "Name": "Quito",
+      "Country": "Ecuador",
+      "Capital": "primary",
+      "Continent": "South America",
+      "Population": "1763275"
+    },
+    {
+      "Name": "Agra",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "1760285"
+    },
+    {
+      "Name": "Peyanvilai",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "1750176"
+    },
+    {
+      "Name": "Lusaka",
+      "Country": "Zambia",
+      "Capital": "primary",
+      "Continent": "Africa",
+      "Population": "1747152"
+    },
+    {
+      "Name": "Indianapolis",
+      "Country": "United States",
+      "Capital": "admin",
+      "Continent": "North America",
+      "Population": "1740984"
+    },
+    {
+      "Name": "Hyderabad City",
+      "Country": "Pakistan",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "1732693"
+    },
+    {
+      "Name": "Pimpri-Chinchwad",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "1729320"
+    },
+    {
+      "Name": "Maracay",
+      "Country": "Venezuela",
+      "Capital": "admin",
+      "Continent": "South America",
+      "Population": "1723236"
+    },
+    {
+      "Name": "Masqat",
+      "Country": "Oman",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "1720000"
+    },
+    {
+      "Name": "Montevideo",
+      "Country": "Uruguay",
+      "Capital": "primary",
+      "Continent": "South America",
+      "Population": "1719453"
+    },
+    {
+      "Name": "Pittsburgh",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "1712828"
+    },
+    {
+      "Name": "Cincinnati",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "1704916"
+    },
+    {
+      "Name": "Manhattan",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "1694263"
+    },
+    {
+      "Name": "Kansas City",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "1686807"
+    },
+    {
+      "Name": "Budapest",
+      "Country": "Hungary",
+      "Capital": "primary",
+      "Continent": "Europe",
+      "Population": "1686222"
+    },
+    {
+      "Name": "Patna",
+      "Country": "India",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "1684222"
+    },
+    {
+      "Name": "Kampala",
+      "Country": "Uganda",
+      "Capital": "primary",
+      "Continent": "",
+      "Population": "1680600"
+    },
+    {
+      "Name": "Beihai",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "1680000"
+    },
+    {
+      "Name": "Sanzhou",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "1680000"
+    },
+    {
+      "Name": "Cleveland",
+      "Country": "United States",
+      "Capital": "",
+      "Continent": "North America",
+      "Population": "1679247"
+    },
+    {
+      "Name": "Conakry",
+      "Country": "Guinea",
+      "Capital": "primary",
+      "Continent": "Africa",
+      "Population": "1667864"
+    },
+    {
+      "Name": "Ximeicun",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "1663542"
+    },
+    {
+      "Name": "Caloocan City",
+      "Country": "Philippines",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "1661584"
+    },
+    {
+      "Name": "Ecatepec",
+      "Country": "Mexico",
+      "Capital": "minor",
+      "Continent": "North America",
+      "Population": "1655015"
+    },
+    {
+      "Name": "Yushan",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "1652159"
+    },
+    {
+      "Name": "Fuxin",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "1647280"
+    },
+    {
+      "Name": "Novosibirsk",
+      "Country": "Russia",
+      "Capital": "admin",
+      "Continent": "Europe",
+      "Population": "1633851"
+    },
+    {
+      "Name": "Bilaspur",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "1625502"
+    },
+    {
+      "Name": "Semarang",
+      "Country": "Indonesia",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "1621384"
+    },
+    {
+      "Name": "Jingdezhen",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "1618979"
+    },
+    {
+      "Name": "Ludhiana",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "1618879"
+    },
+    {
+      "Name": "Liaoyang",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "1604580"
+    },
+    {
+      "Name": "Jiangyin",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "1595138"
+    },
+    {
+      "Name": "Valencia",
+      "Country": "Spain",
+      "Capital": "admin",
+      "Continent": "Europe",
+      "Population": "1595000"
+    },
+    {
+      "Name": "Shuozhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "1593444"
+    },
+    {
+      "Name": "Leon de los Aldama",
+      "Country": "Mexico",
+      "Capital": "minor",
+      "Continent": "North America",
+      "Population": "1579803"
+    },
+    {
+      "Name": "Columbus",
+      "Country": "United States",
+      "Capital": "admin",
+      "Continent": "North America",
+      "Population": "1578153"
+    },
+    {
+      "Name": "Puebla",
+      "Country": "Mexico",
+      "Capital": "admin",
+      "Continent": "North America",
+      "Population": "1576259"
+    },
+    {
+      "Name": "Bien Hoa",
+      "Country": "Vietnam",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "1575000"
+    },
+    {
+      "Name": "Chengtangcun",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "1574648"
+    },
+    {
+      "Name": "Yopougon",
+      "Country": "Côte d’Ivoire",
+      "Capital": "",
+      "Continent": "",
+      "Population": "1571065"
+    },
+    {
+      "Name": "Hebi",
+      "Country": "China",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "1565973"
+    },
+    {
+      "Name": "Shiraz",
+      "Country": "Iran",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "1565572"
+    },
+    {
+      "Name": "Dushanbe",
+      "Country": "Tajikistan",
+      "Capital": "primary",
+      "Continent": "Asia",
+      "Population": "1564700"
+    },
+    {
+      "Name": "Madurai",
+      "Country": "India",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "1561129"
+    },
+    {
+      "Name": "Huzhou",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "1558826"
+    },
+    {
+      "Name": "Harare",
+      "Country": "Zimbabwe",
+      "Capital": "primary",
+      "Continent": "Africa",
+      "Population": "1558823"
+    },
+    {
+      "Name": "Tabriz",
+      "Country": "Iran",
+      "Capital": "admin",
+      "Continent": "Asia",
+      "Population": "1558693"
+    },
+    {
+      "Name": "Jamshedpur",
+      "Country": "India",
+      "Capital": "",
+      "Continent": "Asia",
+      "Population": "1558000"
+    },
+    {
+      "Name": "Baicheng",
+      "Country": "China",
+      "Capital": "minor",
+      "Continent": "Asia",
+      "Population": "1551378"
+    },
+    {
+      "Name": "San Jose",
+      "Country": "Costa Rica",
+      "Capital": "primary",
+      "Continent": "North America",
+      "Population": "1543000"
+    }
+  ]
+}
